@@ -3,9 +3,9 @@ from pathlib import Path
 
 
 input_files = [
-    "data_folder/test_csv_1.csv",
-    "data_folder/test_csv_2.csv",
-    "data_folder/test_csv_3.csv",
+    "data_folder_csv/test_csv_1.csv",
+    "data_folder_csv/test_csv_2.csv",
+    "data_folder_csv/test_csv_3.csv",
 ]
 
 
